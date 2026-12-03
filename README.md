@@ -74,8 +74,6 @@ Underscores
 *italics*\
 **bold**\
 ***bold italics***\
-superscript^2^\
-subscript~2~\
 ~~strikethrough~~\
 `verbatim code`
 
